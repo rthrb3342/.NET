@@ -1,0 +1,41 @@
+
+INSERT INTO TutorialAppSchema.Computer (
+                Motherboard,
+                CPUCores,
+                HasWifi,
+                HasLTE,
+                ReleaseDate,
+                Price,
+                VideoCard
+                ) VALUES ('Z790','16','1','0','2025-09-03','10000.00','RTX 4060')
+INSERT INTO TutorialAppSchema.Computer (
+                Motherboard,
+                CPUCores,
+                HasWifi,
+                HasLTE,
+                ReleaseDate,
+                Price,
+                VideoCard
+                ) VALUES ('Z790','16','1','0','2025-09-03','10000.00','RTX 4060')
+
+INSERT INTO TutorialAppSchema.Computer (
+                Motherboard,
+                CPUCores,
+                HasWifi,
+                HasLTE,
+                ReleaseDate,
+                Price,
+                VideoCard
+                ) VALUES ('Z790','16','1','0','2025-09-03','10000.00','RTX 4060')
+
+
+INSERT INTO TutorialAppSchema.Computer (
+                Motherboard,
+                CPUCores,
+                HasWifi,
+                HasLTE,
+                ReleaseDate,
+                Price,
+                VideoCard
+                ) VALUES ('Z790','16','1','0','2025-09-03','10000.00','RTX 4060')
+
